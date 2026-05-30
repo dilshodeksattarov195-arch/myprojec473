@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionsync",
+        "uuid": 1493261,
+        "checksum": "59f4uy"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "production"
+    }
+}
